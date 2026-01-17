@@ -405,7 +405,7 @@ All endpoints return consistent error format:
 ### Quick Start
 ```bash
 # Clone and setup
-git clone <repository>
+git clone https://github.com/OfficialDiLi/revunion-ai-service.git
 cd revunion-ai-service
 
 # Configure environment
