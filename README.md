@@ -674,10 +674,9 @@ uv run python3 -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload --log-lev
 
 ## 16. What This Is Not
 
-* Not an AI startup pitch
+
 * Not a monolithic backend
 * Not a single-provider lock-in
-* Not a replacement for developer thinking
 * Not a chatbot or conversation interface
 
 AI here is a **tool** for specific, well-defined tasks.
