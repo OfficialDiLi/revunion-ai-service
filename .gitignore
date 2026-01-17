@@ -1,0 +1,45 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.eggs/
+.ruffle_cache/
+.ruff_cache/
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+# Environment variables files
+.env
+.env.*.local
+# macOS files
+.DS_Store
+# Node modules
+node_modules/           
+# Coverage reports
+htmlcov/
+.coverage   
+# Virtual environments
+.venv
+venv/
+ENV/
+env/
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints      
+# pytest cache
+.pytest_cache/
+# mypy cache
+.mypy_cache/    
+# Celery beat schedule file
+celerybeat-schedule
+# Sphinx documentation build
+docs/_build/            
